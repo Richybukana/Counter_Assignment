@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Axia Cohort 9</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Interactive Dashboard</h1>
+        <button id="theme-toggle" class="btn-secondary">Toggle Dark Mode</button>
+    </header>
+
+    <main>
+        <section class="counter-container">
+            <h2>Counter</h2>
+            <div id="counter-value">0</div>
+            <div class="controls">
+                <button id="decrement" class="btn">-</button>
+                <button id="reset" class="btn">Reset</button>
+                <button id="increment" class="btn">+</button>
+            </div>
+        </section>
+
+        <section class="users-container">
+            <div class="users-header">
+                <h2>User Directory</h2>
+                <button id="load-users" class="btn-primary">Load Users</button>
+            </div>
+            <div id="user-grid" class="user-grid">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
